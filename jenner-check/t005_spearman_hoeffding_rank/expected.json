@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T22:23:41.018420Z",
+  "_captured_run_id": "r_7afbec0ed6a846febc505616a303c909",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.EARTHQUAKES has 80 observations and 12 variables.",
+    "NOTE: Option OBS changed to 100."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

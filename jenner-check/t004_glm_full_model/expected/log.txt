@@ -1,0 +1,94 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data earthquakes;
+5            input id country :$8. direction :$1. lat long dist depth md richter mw ms mb;
+6          datalines;
+87         ;
+88         run;
+
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         *question 3;
+91         *complete model;
+92         ods trace on;
+93         proc glm data=earthquakes plots(only)=diagnostics;
+94           class country direction;
+95           model richter=lat long dist depth md mw ms mb country direction/ solution clparm;
+96         run;
+97         quit;
+Output Added:
+-------------
+Name:       OverallANOVA
+Label:      Analysis of Variance
+Path:       Glm.OverallANOVA
+-------------
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+98         ods trace off;
+99
+100        ods select OverallANOVA;
+101        proc glm data=earthquakes plots(only)=diagnostics;
+102          class country direction;
+103          model richter=lat long dist depth md mw ms mb country direction/ solution clparm;
+104          footnote1 bold justify=left "Table 11";
+105          footnote2 font='Garamond' italic justify=left height=4 "ANOVA table of the general model";
+106        run;
+107        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+108
+109        ods select FitStatistics;
+110        proc glm data=earthquakes plots(only)=diagnostics;
+111          class country direction;
+112          model richter=lat long dist depth md mw ms mb country direction/ solution clparm;
+113          footnote1 bold justify=left "Table 12";
+114          footnote2 font='Garamond' italic justify=left height=4 "Statistics of the general model";
+115        run;
+116        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+117
+118        ods select ParameterEstimates;
+119        proc glm data=earthquakes plots(only)=diagnostics;
+120          class country direction;
+121          model richter=lat long dist depth md mw ms mb country direction/ solution clparm;
+122          footnote1 bold justify=left "Table 13";
+123          footnote2 font='Garamond' italic justify=left height=4 "Parameters estimates of the general model";
+124        run;
+125        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+126
+127        ods select DiagnosticsPanel;
+128        proc glm data=earthquakes plots(only)=diagnostics;
+129          class country direction;
+130          model richter=lat long dist depth md mw ms mb country direction/ solution clparm;
+131          footnote1 bold justify=left "Figure 13";
+132          footnote2 font='Garamond' italic justify=left height=4 "Diagnostic plots";
+133        run;
+134        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+135

@@ -1,0 +1,193 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data earthquakes;
+5            input id country :$8. direction :$1. lat long dist depth md richter mw ms mb;
+6          datalines;
+87         ;
+88         run;
+
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         *question 2;
+91         ods trace on;
+92         proc glm data=earthquakes plots=diagnostics PLOTS(MAXPOINTS=NONE);
+93           class country;
+94           model mw=country;
+95           output out=Q2 predicted=predict cookd=cook;
+96         run;
+97         quit;
+Output Added:
+-------------
+Name:       OverallANOVA
+Label:      Analysis of Variance
+Path:       Glm.OverallANOVA
+-------------
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+98         ods trace off;
+99
+100        ods output ClassLevels = Claslev;
+101        ods output Nobs = Nobs;
+102        ods output overallanova = OvOAnova;
+103        ods output FitStatistics = fitstat;
+104        ods output modelanova = modanov;
+105        proc glm data=earthquakes plots=diagnostics PLOTS(MAXPOINTS=NONE);
+106          class country;
+107          model mw=country;
+108          output out=Q2 predicted=predict cookd=cook;
+109        run;
+110        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+111
+112        proc print data=claslev;
+113        run;
+
+NOTE: There were 1 observations read from the data set WORK.CLASLEV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114        proc print data=nobs;
+115        run;
+
+NOTE: There were 2 observations read from the data set WORK.NOBS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116        proc print data=ovoanova;
+117        run;
+
+NOTE: There were 3 observations read from the data set WORK.OVOANOVA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+118        proc print data=fitstat;
+119        run;
+
+NOTE: There were 1 observations read from the data set WORK.FITSTAT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120        proc print data=modanov;
+121        footnote1 bold justify=left "Table 8";
+122        footnote2 font='Garamond' italic justify=left height=4 "Statistics and ANOVA model";
+123        run;
+
+NOTE: There were 2 observations read from the data set WORK.MODANOV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124
+125        ods select DiagnosticsPanel;
+126        proc glm data=earthquakes plots=diagnostics PLOTS(MAXPOINTS=NONE);
+127          class country;
+128          model mw=country;
+129          output out=Q2 predicted=predict cookd=cook;
+130          footnote1 bold justify= left height=3 "Figure 11";
+131          footnote2 font='Garamond' italic justify=left height=5"Diagnostic plots";
+132        run;
+133
+134        ods select BoxPlot;
+135        proc glm data=earthquakes plots=diagnostics PLOTS(MAXPOINTS=NONE);
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+136          class country;
+137          model mw=country;
+138          output out=Q2 predicted=predict cookd=cook;
+139          footnote1 bold justify=left "Figure 12";
+140          footnote2 font='Garamond' italic justify=left height=4 "Box plot";
+141        run;
+142
+143        ods trace on;
+144        proc glm data=earthquakes plots(only)=(diffplot(center));
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+145          class country;
+146          model mw=country;
+147          lsmeans country / pdiff=all adjust=tukey;
+148        run;
+149        quit;
+Output Added:
+-------------
+Name:       OverallANOVA
+Label:      Analysis of Variance
+Path:       Glm.OverallANOVA
+-------------
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.41 seconds
+      cpu time            0.41 seconds
+      
+
+150        ods trace off;
+151
+152        ods select LSMeans;
+153        proc glm data=earthquakes plots(only)=(diffplot(center));
+154          class country;
+155          model mw=country;
+156          lsmeans country / pdiff=all adjust=tukey;
+157          footnote1 bold justify=left "Table 9";
+158          footnote2 font='Garamond' italic justify=left height=4 "Index for each level of the variable country";
+159        run;
+160
+161        ods select Diff;
+162        proc glm data=earthquakes plots(only)=(diffplot(center));
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.41 seconds
+      cpu time            0.41 seconds
+      
+
+163          class country;
+164          model mw=country;
+165          lsmeans country / pdiff=all adjust=tukey;
+166          footnote1 bold justify=left "Table 10";
+167          footnote2 font='Garamond' italic justify=left height=4 "Significance of each level of the variable country";
+168        run;
+169
+170        ods select DiffPlot;
+171        proc glm data=earthquakes plots(only)=(diffplot(center));
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.42 seconds
+      cpu time            0.42 seconds
+      
+
+172          class country;
+173          model mw=country;
+174          lsmeans country / pdiff=all adjust=tukey;
+175          footnote1 bold justify=left "Figure 13";
+176          footnote2 font='Garamond' italic justify=left height=4 "Confidence interval for the difference between the mean of mw for each country";
+177        run;
+178
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.42 seconds
+      cpu time            0.42 seconds
+      
+

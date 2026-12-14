@@ -1,0 +1,144 @@
+                                                   The Jenner System               22:23 Monday, December 14, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information               
+
+                                  Class        Levels  Values                         
+                                  ---------  --------  -------------------------------
+                                  country           5  Chile Greece Italy Japan Turkey
+                                  direction         4  E N S W                        
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     2
+
+                                                   The GLM Procedure
+                                              Dependent Variable: richter                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  15  65.87356902   4.39157127     24.51    <.0001
+                        Error                  64  11.46530598   0.17914541                    
+                        Corrected Total        79  77.33887500                                 
+
+                                      R-Square  Coeff Var  Root MSE  richter Mean
+                                      --------  ---------  --------  ------------
+                                      0.851752   8.387530  0.423256      5.046250
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           lat               1   0.86684820   0.86684820      4.84    0.0314
+                           long              1   0.80861575   0.80861575      4.51    0.0375
+                           dist              1   0.81809860   0.81809860      4.57    0.0364
+                           depth             1   4.84673614   4.84673614     27.05    <.0001
+                           md                1  25.23745403  25.23745403    140.88    <.0001
+                           mw                1  29.89124835  29.89124835    166.85    <.0001
+                           ms                1   0.36000076   0.36000076      2.01    0.1612
+                           mb                1   0.46891080   0.46891080      2.62    0.1106
+                           country           4   1.75735809   0.43933952      2.45    0.0548
+                           direction         3   0.81829829   0.27276610      1.52    0.2171
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           lat               1   0.07019876   0.07019876      0.39    0.5336
+                           long              1   0.01997143   0.01997143      0.11    0.7396
+                           dist              1   0.00001778   0.00001778      0.00    0.9921
+                           depth             1   0.11278205   0.11278205      0.63    0.4305
+                           md                1   0.03032554   0.03032554      0.17    0.6821
+                           mw                1   0.88083626   0.88083626      4.92    0.0302
+                           ms                1   0.32360948   0.32360948      1.81    0.1837
+                           mb                1   0.29540524   0.29540524      1.65    0.2037
+                           country           4   2.06376813   0.51594203      2.88    0.0295
+                           direction         3   0.81829829   0.27276610      1.52    0.2171
+
+                                            Standard                                                         
+          Parameter             Estimate       Error   t Value  Pr > |t|  95% Confidence Limits              
+          --------------  --------------  ----------  --------  --------  ---------------------  ------------
+          Intercept       -0.347754244 B  0.58883938     -0.59    0.5569           -1.524096143   0.828587655
+          lat              0.007435905    0.01187878      0.63    0.5336           -0.016294691   0.031166501
+          long             0.001169864    0.00350375      0.33    0.7396           -0.005829688   0.008169415
+          dist            -0.000009124    0.00091588     -0.01    0.9921           -0.001838797   0.001820549
+          depth            0.002671598    0.00336708      0.79    0.4305           -0.004054926   0.009398121
+          md              -0.017734325    0.04310357     -0.41    0.6821           -0.103843598   0.068374948
+          mw               0.589239002    0.26573376      2.22    0.0302            0.058374792   1.120103212
+          ms               0.246356692    0.18329752      1.34    0.1837           -0.119822194   0.612535577
+          mb               0.202386244    0.15760672      1.28    0.2037           -0.112469373   0.517241861
+          country Chile   -0.377278624 B  0.18552170     -2.03    0.0461           -0.747900832  -0.006656416
+          country Greece  -0.115598374 B  0.16244177     -0.71    0.4793           -0.440113120   0.208916372
+          country Italy   -0.121625789 B  0.16770095     -0.73    0.4709           -0.456646950   0.213395371
+          country Japan    0.197266109 B  0.16512288      1.19    0.2366           -0.132604768   0.527136986
+          country Turkey   0.000000000 B           .         .         .                                     
+          direction E     -0.133631255 B  0.16322208     -0.82    0.4160           -0.459704840   0.192442330
+          direction N     -0.057360741 B  0.17323396     -0.33    0.7416           -0.403435359   0.288713876
+          direction S      0.135732916 B  0.16044881      0.85    0.4007           -0.184800424   0.456266255
+          direction W      0.000000000 B           .         .         .                                     
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     3
+
+                                                   The GLM Procedure
+                                              Dependent Variable: richter                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  15  65.87356902   4.39157127     24.51    <.0001
+                        Error                  64  11.46530598   0.17914541                    
+                        Corrected Total        79  77.33887500                                 
+
+
+Table 11
+ANOVA table of the general model
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     4
+
+                                                   The GLM Procedure
+                                              Dependent Variable: richter        
+
+                                      R-Square  Coeff Var  Root MSE  richter Mean
+                                      --------  ---------  --------  ------------
+                                      0.851752   8.387530  0.423256      5.046250
+
+
+Table 12
+Statistics of the general model
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     5
+
+                                                   The GLM Procedure
+                                              Dependent Variable: richter                                    
+
+                                            Standard                                                         
+          Parameter             Estimate       Error   t Value  Pr > |t|  95% Confidence Limits              
+          --------------  --------------  ----------  --------  --------  ---------------------  ------------
+          Intercept       -0.347754244 B  0.58883938     -0.59    0.5569           -1.524096143   0.828587655
+          lat              0.007435905    0.01187878      0.63    0.5336           -0.016294691   0.031166501
+          long             0.001169864    0.00350375      0.33    0.7396           -0.005829688   0.008169415
+          dist            -0.000009124    0.00091588     -0.01    0.9921           -0.001838797   0.001820549
+          depth            0.002671598    0.00336708      0.79    0.4305           -0.004054926   0.009398121
+          md              -0.017734325    0.04310357     -0.41    0.6821           -0.103843598   0.068374948
+          mw               0.589239002    0.26573376      2.22    0.0302            0.058374792   1.120103212
+          ms               0.246356692    0.18329752      1.34    0.1837           -0.119822194   0.612535577
+          mb               0.202386244    0.15760672      1.28    0.2037           -0.112469373   0.517241861
+          country Chile   -0.377278624 B  0.18552170     -2.03    0.0461           -0.747900832  -0.006656416
+          country Greece  -0.115598374 B  0.16244177     -0.71    0.4793           -0.440113120   0.208916372
+          country Italy   -0.121625789 B  0.16770095     -0.73    0.4709           -0.456646950   0.213395371
+          country Japan    0.197266109 B  0.16512288      1.19    0.2366           -0.132604768   0.527136986
+          country Turkey   0.000000000 B           .         .         .                                     
+          direction E     -0.133631255 B  0.16322208     -0.82    0.4160           -0.459704840   0.192442330
+          direction N     -0.057360741 B  0.17323396     -0.33    0.7416           -0.403435359   0.288713876
+          direction S      0.135732916 B  0.16044881      0.85    0.4007           -0.184800424   0.456266255
+          direction W      0.000000000 B           .         .         .                                     
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+Table 13
+Parameters estimates of the general model

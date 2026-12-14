@@ -1,0 +1,96 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data earthquakes;
+5            input id country :$8. direction :$1. lat long dist depth md richter mw ms mb;
+6          datalines;
+87         ;
+88         run;
+
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         *Hoeffdings and Spearman statistics;
+91         %let varNames = lat long dist depth md mw ms mb;
+92
+93         ods output spearmancorr=spearman hoeffdingcorr=hoeffding;
+94
+95         proc corr data=earthquakes spearman hoeffding;
+96           var richter;
+97           with &varNames;
+98         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+99
+100        proc sort data=spearman;
+101          by variable;
+102        run;
+NOTE: There were 8 observations read from the data set WORK.SPEARMAN.
+NOTE: The data set WORK.SPEARMAN has 8 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        proc sort data=hoeffding;
+105          by variable;
+106        run;
+NOTE: There were 8 observations read from the data set WORK.HOEFFDING.
+NOTE: The data set WORK.HOEFFDING has 8 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+107
+108        data coefficients;
+109          merge spearman(rename=(richter=scoef prichter=spvalue)) hoeffding(rename=(richter=hcoef prichter=hpvalue));
+110          by variable;
+111          scoef_abs=abs(scoef);
+112          hcoef_abs=abs(hcoef);
+113        run;
+
+NOTE: There were 8 observations read from the data set WORK.SPEARMAN.
+NOTE: There were 8 observations read from the data set WORK.HOEFFDING.
+NOTE: The data set WORK.COEFFICIENTS has 8 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+114
+115        proc rank data=coefficients out=coefficients_rank;
+116          var scoef_abs hcoef_abs;
+117          ranks ranksp rankho;
+118        run;
+
+NOTE: There were 8 observations read from the data set WORK.COEFFICIENTS.
+NOTE: The data set WORK.COEFFICIENTS_RANK has 8 observations and 9 variables.
+NOTE: PROCEDURE RANK used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+119
+120        proc print data=coefficients_rank;
+121          var variable ranksp rankho scoef spvalue hcoef hpvalue;
+122          footnote1 bold justify=left "Table 14";
+123          footnote2 font='Garamond' italic justify=left height=4 "Spearman and Hoeffding ranks";
+124        run;
+
+NOTE: There were 8 observations read from the data set WORK.COEFFICIENTS_RANK.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125

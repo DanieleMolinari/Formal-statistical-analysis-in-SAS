@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_exploratory_means_corr",
+  "source_file": "Earthquakes.sas",
+  "source_blob_sha": "37ea900d3c4cd9fbb2db5e2d188ef721fd8f0c65",
+  "source_commit": "c00c59963e852b07d693e54797c786258faea2d3",
+  "notes": "Descriptive statistics and correlation table (PROC MEANS, PROC CORR), lines 6-28. The course library data (LabRep.earthquakes) is not in the repo, so the bundle starts with an 80-row simulated earthquakes data step with the same variable names; the analysis statements are the original ones, unchanged."
+}

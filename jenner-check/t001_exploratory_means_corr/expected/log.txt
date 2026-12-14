@@ -1,0 +1,56 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data earthquakes;
+5            input id country :$8. direction :$1. lat long dist depth md richter mw ms mb;
+6          datalines;
+87         ;
+88         run;
+
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         options nodate nonumber;
+91         proc means data=earthquakes mean stddev min max clm q1 median q3;
+92          footnote1 bold justify=left 'Table 1';
+93          footnote3 font='Times New Roman' italic justify=left height=3 'Table of descriptive statistics';
+94         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+95
+96         *Counting missing values;
+97         proc means data=earthquakes
+98           NMISS;
+99           footnote1 bold justify=left 'Table 2';
+100          footnote3 font='Times New Roman' italic justify=left height=3 'Missing values for each variable';
+101        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102
+103
+104        *correlation table;
+105        %let Vars = lat long dist depth md richter mw ms mb;
+106        ods noproctitle;
+107        options nodate nonumber;
+108        proc corr data=earthquakes rank nosimple;
+109         var &vars;
+110         footnote1 bold justify=left 'Table 5';
+111         footnote3 font='Times New Roman' italic justify=left height=3 'Table of correlation of all variables except id and the two character variables country and direction';
+112        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+113

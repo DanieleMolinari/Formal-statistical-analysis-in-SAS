@@ -1,0 +1,78 @@
+                                                   The Jenner System               22:23 Monday, December 14, 2026     1
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : xm
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           80       5.3412500       0.9275930       3.5000000       7.4000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     2
+
+                                                  The TTEST Procedure
+                                                     Variable:  xm
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     80    5.3413    0.9276    0.1037    3.5000    7.4000
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                 5.3413    5.1348    5.5477    0.9276    0.8028    1.0987
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    79     11.97    <.0001
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     3
+
+                                                                                             Lower      Upper
+           Obs    Variable     N      Mean      StdDev     StdErr    Minimum    Maximum     CLMean     CLMean
+
+            1        xm       80    5.34125    0.92759    0.10371      3.5        7.4      5.13482    5.54768
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     4
+
+                                                                                         Lower      Upper
+                                                        Lower      Upper                 CLStd      CLStd
+              Obs    Variable    Method      Mean      CLMean     CLMean     StdDev        Dev        Dev
+
+               1        xm                 5.34125    5.13482    5.54768    0.92759    0.80279    1.09871
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     5
+
+                         Obs    Variable    Method    Variances    DF     tValue       Probt
+
+                          1        xm                              79    11.9687    1.9965E-19
+
+
+Table 6
+Statistics and T test
+
+                                  One sample T-test. Mean of logxm different from 4.1?                                 6
+                                                                                   22:23 Monday, December 14, 2026
+
+                                                  The TTEST Procedure
+                                                    Variable:  logxm
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     80    1.6601    0.1777    0.0199    1.2528    2.0015
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                 1.6601    1.6206    1.6997    0.1777    0.1538    0.2105
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    79   -122.78    <.0001
+
+
+figure 8
+QQ plot of xm

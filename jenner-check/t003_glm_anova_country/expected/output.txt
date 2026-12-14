@@ -1,0 +1,390 @@
+                                                   The Jenner System               22:23 Monday, December 14, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information              
+
+                                  Class       Levels  Values                         
+                                  --------  --------  -------------------------------
+                                  country          5  Chile Greece Italy Japan Turkey
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     2
+
+                                                   The GLM Procedure
+                                                Dependent Variable: mw                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   4.59289869   1.14822467      1.60    0.1832
+                        Error                  75  53.82660131   0.71768802                    
+                        Corrected Total        79  58.41950000                                 
+
+                                        R-Square  Coeff Var  Root MSE   mw Mean
+                                        --------  ---------  --------  --------
+                                        0.078619   16.95177  0.847165  4.997500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            country          4  4.59289869   1.14822467      1.60    0.1832
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            country          4   4.59289869   1.14822467      1.60    0.1832
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information              
+
+                                  Class       Levels  Values                         
+                                  --------  --------  -------------------------------
+                                  country          5  Chile Greece Italy Japan Turkey
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     4
+
+                                                   The GLM Procedure
+                                                Dependent Variable: mw                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   4.59289869   1.14822467      1.60    0.1832
+                        Error                  75  53.82660131   0.71768802                    
+                        Corrected Total        79  58.41950000                                 
+
+                                        R-Square  Coeff Var  Root MSE   mw Mean
+                                        --------  ---------  --------  --------
+                                        0.078619   16.95177  0.847165  4.997500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            country          4  4.59289869   1.14822467      1.60    0.1832
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            country          4   4.59289869   1.14822467      1.60    0.1832
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     5
+
+                              Obs    Class      Levels    Values
+
+                               1     country       5      Chile Greece Italy Japan Turkey
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     6
+
+                                                                            NObs    NObs
+                                Obs    Label                           N    Read    Used
+
+                                 1     Number of Observations Read    80     80      80
+                                 2     Number of Observations Used    80     80      80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     7
+
+          Obs    Dependent    Source             DF         SS         MS            FValue           ProbF
+
+           1        mw        Model               4     4.5929    1.1482246732    1.5998938889    0.1831760817
+           2        mw        Error              75    53.8266    0.7176880174               _               _
+           3        mw        Corrected Total    79    58.4195               _               _               _
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     8
+
+                                                                                      Dep
+                              Obs    Dependent     RSquare         CV    RootMSE     Mean
+
+                               1        mw        0.078619    16.9518    0.84716    4.9975
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026     9
+
+                                  Hypothesis
+              Obs    Dependent       Type       Source     DF         SS         MS     FValue      ProbF
+
+               1        mw             1        country     4    4.59290    1.14822    1.59989    0.18318
+               2        mw             3        country     4    4.59290    1.14822    1.59989    0.18318
+
+
+Table 8
+Statistics and ANOVA model
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    10
+
+                                                   The GLM Procedure
+                                                Class Level Information              
+
+                                  Class       Levels  Values                         
+                                  --------  --------  -------------------------------
+                                  country          5  Chile Greece Italy Japan Turkey
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    11
+
+                                                   The GLM Procedure
+                                                Dependent Variable: mw                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   4.59289869   1.14822467      1.60    0.1832
+                        Error                  75  53.82660131   0.71768802                    
+                        Corrected Total        79  58.41950000                                 
+
+                                        R-Square  Coeff Var  Root MSE   mw Mean
+                                        --------  ---------  --------  --------
+                                        0.078619   16.95177  0.847165  4.997500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            country          4  4.59289869   1.14822467      1.60    0.1832
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            country          4   4.59289869   1.14822467      1.60    0.1832
+
+
+Figure 12
+Box plot
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    12
+
+                                                   The GLM Procedure
+                                                Class Level Information              
+
+                                  Class       Levels  Values                         
+                                  --------  --------  -------------------------------
+                                  country          5  Chile Greece Italy Japan Turkey
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    13
+
+                                                   The GLM Procedure
+                                                Dependent Variable: mw                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   4.59289869   1.14822467      1.60    0.1832
+                        Error                  75  53.82660131   0.71768802                    
+                        Corrected Total        79  58.41950000                                 
+
+                                        R-Square  Coeff Var  Root MSE   mw Mean
+                                        --------  ---------  --------  --------
+                                        0.078619   16.95177  0.847165  4.997500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            country          4  4.59289869   1.14822467      1.60    0.1832
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            country          4   4.59289869   1.14822467      1.60    0.1832
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    14
+
+                                                   The GLM Procedure
+                                        Least Squares Means     
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                          LSMEAN
+                                   country   mw LSMEAN    Number
+                                   --------  ---------  --------
+                                   Chile     4.7916667         1
+                                   Greece    5.3666667         2
+                                   Italy     4.7388889         3
+                                   Japan     4.9647059         4
+                                   Turkey    4.9916667         5
+
+                                         Least Squares Means for effect country          
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                                 Dependent Variable: mw                  
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.3393    0.9998    0.9826    0.9779
+                               2           0.3393              0.1541    0.5950    0.7379
+                               3           0.9998    0.1541              0.9333    0.9296
+                               4           0.9826    0.5950    0.9333              1.0000
+                               5           0.9779    0.7379    0.9296    1.0000          
+
+
+Figure 12
+Box plot
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    15
+
+                                                   The GLM Procedure
+                                        Least Squares Means     
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                          LSMEAN
+                                   country   mw LSMEAN    Number
+                                   --------  ---------  --------
+                                   Chile     4.7916667         1
+                                   Greece    5.3666667         2
+                                   Italy     4.7388889         3
+                                   Japan     4.9647059         4
+                                   Turkey    4.9916667         5
+
+
+Table 9
+Index for each level of the variable country
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    16
+
+                                                   The GLM Procedure
+                                                Class Level Information              
+
+                                  Class       Levels  Values                         
+                                  --------  --------  -------------------------------
+                                  country          5  Chile Greece Italy Japan Turkey
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    17
+
+                                                   The GLM Procedure
+                                                Dependent Variable: mw                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   4.59289869   1.14822467      1.60    0.1832
+                        Error                  75  53.82660131   0.71768802                    
+                        Corrected Total        79  58.41950000                                 
+
+                                        R-Square  Coeff Var  Root MSE   mw Mean
+                                        --------  ---------  --------  --------
+                                        0.078619   16.95177  0.847165  4.997500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            country          4  4.59289869   1.14822467      1.60    0.1832
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            country          4   4.59289869   1.14822467      1.60    0.1832
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    18
+
+                                                   The GLM Procedure
+                                        Least Squares Means     
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                          LSMEAN
+                                   country   mw LSMEAN    Number
+                                   --------  ---------  --------
+                                   Chile     4.7916667         1
+                                   Greece    5.3666667         2
+                                   Italy     4.7388889         3
+                                   Japan     4.9647059         4
+                                   Turkey    4.9916667         5
+
+                                         Least Squares Means for effect country          
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                                 Dependent Variable: mw                  
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.3393    0.9998    0.9826    0.9779
+                               2           0.3393              0.1541    0.5950    0.7379
+                               3           0.9998    0.1541              0.9333    0.9296
+                               4           0.9826    0.5950    0.9333              1.0000
+                               5           0.9779    0.7379    0.9296    1.0000          
+
+
+Table 10
+Significance of each level of the variable country
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    19
+
+                                                   The GLM Procedure
+                                                Class Level Information              
+
+                                  Class       Levels  Values                         
+                                  --------  --------  -------------------------------
+                                  country          5  Chile Greece Italy Japan Turkey
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    20
+
+                                                   The GLM Procedure
+                                                Dependent Variable: mw                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   4.59289869   1.14822467      1.60    0.1832
+                        Error                  75  53.82660131   0.71768802                    
+                        Corrected Total        79  58.41950000                                 
+
+                                        R-Square  Coeff Var  Root MSE   mw Mean
+                                        --------  ---------  --------  --------
+                                        0.078619   16.95177  0.847165  4.997500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            country          4  4.59289869   1.14822467      1.60    0.1832
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            country          4   4.59289869   1.14822467      1.60    0.1832
+
+
+                                                   The Jenner System               22:23 Monday, December 14, 2026    21
+
+                                                   The GLM Procedure
+                                        Least Squares Means     
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                          LSMEAN
+                                   country   mw LSMEAN    Number
+                                   --------  ---------  --------
+                                   Chile     4.7916667         1
+                                   Greece    5.3666667         2
+                                   Italy     4.7388889         3
+                                   Japan     4.9647059         4
+                                   Turkey    4.9916667         5
+
+                                         Least Squares Means for effect country          
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                                 Dependent Variable: mw                  
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.3393    0.9998    0.9826    0.9779
+                               2           0.3393              0.1541    0.5950    0.7379
+                               3           0.9998    0.1541              0.9333    0.9296
+                               4           0.9826    0.5950    0.9333              1.0000
+                               5           0.9779    0.7379    0.9296    1.0000          
+
+
+Figure 13
+Confidence interval for the difference between the mean of mw for each country

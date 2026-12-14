@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_glm_full_model",
+  "source_file": "Earthquakes.sas",
+  "source_blob_sha": "37ea900d3c4cd9fbb2db5e2d188ef721fd8f0c65",
+  "source_commit": "c00c59963e852b07d693e54797c786258faea2d3",
+  "notes": "Full PROC GLM of richter on all numeric variables plus country and direction, lines 315-359. The course library data (LabRep.earthquakes) is not in the repo, so the bundle starts with an 80-row simulated earthquakes data step with the same variable names; the analysis statements are the original ones, unchanged."
+}

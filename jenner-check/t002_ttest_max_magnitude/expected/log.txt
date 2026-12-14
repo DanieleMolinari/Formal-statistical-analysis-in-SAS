@@ -1,0 +1,139 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data earthquakes;
+5            input id country :$8. direction :$1. lat long dist depth md richter mw ms mb;
+6          datalines;
+87         ;
+88         run;
+
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         data earthquakes;
+91         set earthquakes;
+92         array values md mw ms mb richter;
+93         xm = max(of values[*]);
+94         run;
+
+NOTE: There were 80 observations read from the data set WORK.EARTHQUAKES.
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+95
+96         proc means data = earthquakes;
+97           var xm;
+98         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+99
+100        ods output Statistics = Statis;
+101        ods output ConfLimits = ConfLim;
+102        ods output TTests = TTest;
+103        proc ttest data=earthquakes H0=4.1 ;
+104          var xm;
+105        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.30 seconds
+      cpu time            0.28 seconds
+      
+
+106
+107        proc print data=Statis;
+108        run;
+
+NOTE: There were 1 observations read from the data set WORK.STATIS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+109        proc print data=conflim;
+110        run;
+
+NOTE: There were 1 observations read from the data set WORK.CONFLIM.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111        proc print data=ttest;
+112        footnote1 bold justify=left "Table 6";
+113        footnote2 font='Garamond' italic justify=left height=4 "Statistics and T test";
+114        run;
+
+NOTE: There were 1 observations read from the data set WORK.TTEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115
+116        ods select SummaryPanel;
+117        proc ttest data=earthquakes H0=4.1 ;
+118          var xm;
+119          footnote1 bold justify=left "figure 7";
+120          footnote2 font='Garamond' italic justify=left height=4 "Histogram of xm with overimposed the Normal and Kernel distributin";
+121        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.24 seconds
+      cpu time            0.24 seconds
+      
+
+122
+123        ods select QQPlot;
+124        proc ttest data=earthquakes H0=4.1 ;
+125          var xm;
+126          footnote1 bold justify=left "figure 8";
+127          footnote2 font='Garamond' italic justify=left height=4 "QQ plot of xm";
+128        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.24 seconds
+      cpu time            0.24 seconds
+      
+
+129
+130        data earthquakes;
+131          set earthquakes;
+132          logxm = log(xm);
+133        run;
+
+NOTE: There were 80 observations read from the data set WORK.EARTHQUAKES.
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 14 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+134        proc ttest data=earthquakes H0=4.1 ;
+135          var logxm;
+136          title 'One sample T-test. Mean of logxm different from 4.1?';
+137        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.24 seconds
+      cpu time            0.24 seconds
+      
+
+138
+139        data earthquakes;
+140          set earthquakes;
+141
+
+NOTE: There were 80 observations read from the data set WORK.EARTHQUAKES.
+NOTE: The data set WORK.EARTHQUAKES has 80 observations and 14 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
